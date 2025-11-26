@@ -144,8 +144,8 @@ void cgtimer_time(cgtimer_t *ts_start);
 void cgsleep_ms_r(cgtimer_t *ts_start, int ms);
 void cgsleep_us_r(cgtimer_t *ts_start, int64_t us);
 #else
-int cgsleep_ms_r(cgtimer_t *ts_start, int ms);
-int64_t cgsleep_us_r(cgtimer_t *ts_start, int64_t us);
+void cgsleep_ms_r(cgtimer_t *ts_start, int ms);
+void cgsleep_us_r(cgtimer_t *ts_start, int64_t us);
 #endif
 int cgtimer_to_ms(cgtimer_t *cgt);
 void cgtimer_sub(cgtimer_t *a, cgtimer_t *b, cgtimer_t *res);
